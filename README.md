@@ -2,6 +2,8 @@
 
 A simple CLI tool to process GLB files and generate PNG screenshots using `screenshot-glb`. Accepts either a single GLB file or a folder (searches recursively).
 
+This tool, by default, renders little 256x256 icons of any .glb file in a dir.
+
 ## Requirements
 
 - Python 3.7+
