@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@shopify/screenshot-glb": "^4.1.0"
+  }
+}
